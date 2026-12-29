@@ -2,7 +2,7 @@
 
 const menu = document.querySelector('#menu');
 const nav = document.querySelector('#nav');
-const links = Array.from(nav.querySelectorAll('a'));
+const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
 const sections = links.map(link => document.querySelector(link.hash));
 
 function toggleMenu(open) {

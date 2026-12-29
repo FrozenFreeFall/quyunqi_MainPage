@@ -26,7 +26,8 @@ header { position: sticky; top: 0; z-index: 5; background: #fdfefb; box-shadow: 
 .brand { gap: 11px; font-weight: 800; letter-spacing: 1px; font-size: 24px }
 .brand img { border-radius: 25% }
 nav { gap: clamp(30px, 3.5vw, 58px); height: 100% }
-nav a { display: grid; position: relative; align-items: center; height: 100%; color: #46584e; font-size: 16px; font-weight: 500 }
+nav a { display: flex; position: relative; align-items: center; height: 100%; color: #46584e; font-size: 16px; font-weight: 500 }
+nav .icon { width: 1em; height: 1em; margin-left: .25em }
 nav a[aria-current], nav a:hover { color: var(--green); text-shadow: 0 0 .45px }
 nav a[aria-current]::after { content: ""; height: 3px; position: absolute; left: 50%; translate: -50%; width: 25px; bottom: 13px; background: var(--green); border-radius: 3px }
 #menu, .narrow { display: none }
@@ -144,9 +145,10 @@ html:has(dialog[open]) { overflow: hidden }
   #menu span { width: 22px; height: 2px; background: var(--ink); transition: transform .2s }
   #menu[aria-expanded="true"] span:first-child { transform: translateY(4px) rotate(45deg) }
   #menu[aria-expanded="true"] span:last-child { transform: translateY(-4px) rotate(-45deg) }
-  nav { position: absolute; inset: 100% 0 auto; background: white; display: none; height: auto; padding: 6px 5.5% 12px; box-shadow: 0 16px 20px #0a382515 }
+  nav { position: absolute; inset: 100% 0 auto; background: white; display: none; height: auto; max-height: calc(100dvh - var(--header)); overflow-y: auto; padding: 6px 5.5% 12px; box-shadow: 0 16px 20px #0a382515 }
   nav.open { display: block }
   nav a { min-height: 52px; border-top: 1px solid var(--line) }
+  nav .icon { margin-left: auto }
   nav a[aria-current]::after { left: auto; right: 0; bottom: 50%; width: 8px; height: 8px; border-radius: 8px }
 }
 @media (max-width: 680px) {
