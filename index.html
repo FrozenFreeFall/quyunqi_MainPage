@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f9faf5">
+  <meta name="description" content="用趣伴云起微信小程序探索海南徒步路线、发现附近活动，和伙伴一起报名、搭车。看视频学会从路线发起、粘贴文案创建、再办一场和套用活动。">
+  <title>趣伴云起 · 去山野，遇见同路人</title>
+  <link rel="icon" href="./web_home/assets/app-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./intro/style.css">
+  <script defer src="./intro/page.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="scan" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3M3 12h18"/></symbol>
+    <symbol id="wechat" viewBox="0 0 32 28">
+      <path fill="currentColor" stroke="none" d="M12.1 1.3C5.75 1.3.7 5.38.7 10.5c0 3.04 1.82 5.53 4.62 7.24l-.95 3.53 4.05-2.06c1.16.31 2.32.5 3.58.5l.83-.02a8.48 8.48 0 0 1-.45-2.64c0-4.87 4.47-8.86 10.2-8.86l.73.02C22.06 4.14 17.57 1.3 12.1 1.3ZM8.17 5.98a1.48 1.48 0 1 1 0 2.96 1.48 1.48 0 0 1 0-2.96Zm7.86 0a1.48 1.48 0 1 1 0 2.96 1.48 1.48 0 0 1 0-2.96Z" fill-rule="evenodd"/>
+      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M22.6 9.63c-5.02 0-9 3.33-9 7.45s3.98 7.47 9 7.47c.98 0 1.93-.15 2.82-.39l3.2 1.7-.8-2.89c2.31-1.36 3.72-3.52 3.72-5.89 0-4.12-4-7.45-8.94-7.45Zm-3.03 3.79a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 1 1 0-2.5Zm6.12 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.9a1.2 1.2 0 0 1 1.9-1L20 11a1.2 1.2 0 0 1 0 2L7.9 20.1a1.2 1.2 0 0 1-1.9-1Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+    <symbol id="mountains" viewBox="0 0 36 24"><path d="m1 22 12-20 12 20H1Zm21-5 6-9 7 14H24M8 11l3 1 2-2 4 2"/><circle cx="23" cy="4" r="2.5" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="./web_home/assets/app-icon.svg" width="40" height="40" alt="">趣伴云起</a>
+      <nav aria-label="页面导航" id="nav">
+        <a href="#top" aria-current="location">首页</a>
+        <a href="#features">功能介绍</a>
+        <a href="#guide">操作演示</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="actions">
+        <a class="btn dark small" href="#join" data-qr><svg class="icon" aria-hidden="true"><use href="#scan"/></svg>扫码体验</a>
+        <button id="menu" aria-label="打开导航" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="slogan">
+      <img class="scenery" src="./intro/mountains.webp" width="1923" height="818" fetchpriority="high" alt="晨光照亮山谷，三位徒步者沿着山脊结伴前行">
+      <div class="wrap hero-copy">
+        <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#mountains"/></svg>海南户外活动小程序</div>
+        <h1 id="slogan">去山野，<br>遇见<span>同路人<svg aria-hidden="true" viewBox="0 0 260 20" preserveAspectRatio="none"><path fill="currentColor" d="M2 14C46 3 180-5 255 8Q261 11 252 12C167 6 70 12 9 19Q0 20 2 14Z"/></svg></span></h1>
+        <p>发现附近的活动，选一条喜欢的路线，<br class="narrow">约上伙伴一起出发。</p>
+        <div class="hero-actions">
+          <a class="btn lime" href="#join" data-qr><svg class="icon wechat" aria-hidden="true"><use href="#wechat"/></svg>打开小程序</a>
+          <a class="btn ghost" href="#guide" id="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>观看演示</a>
+        </div>
+      </div>
+    </section>
+    <section id="features" aria-label="功能介绍">
+      <div class="wrap features">
+        <article>
+          <svg class="drawing" viewBox="0 0 60 60" aria-hidden="true">
+            <path class="wash" d="M6 20Q16-1 40 10Q63 19 50 43Q42 58 20 53Q1 47 6 20Z"/>
+            <circle class="sun" cx="45" cy="15" r="6"/>
+            <path d="m4 45 18-33 19 33H4Zm29-14 6-10 17 24H40M15 26l5 1 4-4 5 4m5 23h13M8 50h19"/>
+            <path d="M22 44c6-5-5-6 0-10" stroke-width="1.7"/>
+          </svg>
+          <div><h2>地图搜山</h2><p>按市县和风景挑路线</p></div>
+        </article>
+        <article>
+          <svg class="drawing" viewBox="0 0 60 60" aria-hidden="true">
+            <path class="wash" d="M6 26Q7 5 27 5Q58 6 54 34Q53 54 20 51Q4 48 6 26"/>
+            <rect x="10" y="13" width="37" height="36" rx="6"/>
+            <path d="M10 24h37M20 8v10M37 8v10M18 32h5m-5 8h8m4-8h2"/>
+            <circle class="sun" cx="45" cy="42" r="11"/><path d="M40 42h10m-5-5v10"/>
+          </svg>
+          <div><h2>快捷发起</h2><p>四种方式创建活动</p></div>
+        </article>
+        <article>
+          <svg class="drawing" viewBox="0 0 60 60" aria-hidden="true">
+            <path class="wash" d="M7 39Q1 20 18 10Q46-2 54 25Q58 49 35 54Q14 59 7 39"/>
+            <circle cx="25" cy="21" r="9"/>
+            <path d="M8 48v-3c0-8 6-13 17-13 5 0 8 1 10 3m1-22a8 8 0 0 1 0 16m4 3q8 0 10 6M8 48h18"/>
+            <circle class="sun" cx="43" cy="43" r="11"/><path d="m38 43 3.3 3.5 7-7"/>
+          </svg>
+          <div><h2>报名候补</h2><p>满员后按顺序递补</p></div>
+        </article>
+        <article>
+          <svg class="drawing" viewBox="0 0 60 60" aria-hidden="true">
+            <path class="wash" d="M5 30Q4 8 28 7Q58 5 55 35Q50 56 23 54Q4 49 5 30"/>
+            <circle class="sun" cx="44" cy="13" r="6"/>
+            <path d="M8 42v-9l6-7 4-10h21l6 10 6 7v9H8Zm6-16h31M13 42v6h7v-6m19 0v6h7v-6M7 24l5 2m40-2-5 2m-32 8h5m19 0h5M25 38h9M9 52h41"/>
+          </svg>
+          <div><h2>搭车同行</h2><p>发布车位，约好上车点</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="guide" class="wrap section" aria-labelledby="guide-title">
+      <div class="section-head">
+        <div><h2 id="guide-title">跟着视频办活动</h2><p>从尖峰岭选线到约车同行，选一章就能开始看。</p></div>
+        <div class="downloads">
+          <a href="./intro/guide.mp4" download="趣伴云起-发起活动与搭车指南-横版.mp4"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>下载横版</a>
+          <a href="./intro/guide-mobile.mp4" download="趣伴云起-发起活动与搭车指南-竖版.mp4"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>下载竖版</a>
+        </div>
+      </div>
+      <div class="lesson">
+        <div class="player">
+          <video id="film" aria-label="趣伴云起发起活动与搭车指南" poster="./intro/preview.jpg" preload="none" controls playsinline>
+            <source src="./intro/guide-mobile.mp4" media="(max-width: 680px) and (orientation: portrait)" type="video/mp4">
+            <source src="./intro/guide.mp4" type="video/mp4">
+            <a href="./intro/guide.mp4">下载操作演示视频</a>
+          </video>
+        </div>
+        <ol class="chapters" aria-label="视频章节">
+          <li><button data-time="4.46"><span>01</span><b>从路线发起</b><time>00:04</time></button></li>
+          <li><button data-time="27.42"><span>02</span><b>粘贴文案创建</b><time>00:27</time></button></li>
+          <li><button data-time="47.09"><span>03</span><b>再办一场</b><time>00:47</time></button></li>
+          <li><button data-time="67.67"><span>04</span><b>套用活动</b><time>01:07</time></button></li>
+          <li><button data-time="87.25"><span>05</span><b>搭车同行</b><time>01:27</time></button></li>
+        </ol>
+      </div>
+      <p id="play-tip" role="status" hidden>请点视频上的播放按钮继续观看，或下载 MP4。</p>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="wrap section answers">
+        <h2 id="faq-title">常见问题</h2>
+        <div>
+          <details>
+            <summary>怎样找一条适合自己的路线？</summary>
+            <p>进入「我的」里的「路线」，按山名搜索，或点「地图搜山」，按市县、自然景观、观景体验和徒步环境筛选。参考线可能只覆盖部分路段，出发前请核对完整路线和开放范围。</p>
+          </details>
+          <details>
+            <summary>「再办一场」和「套用活动」有什么区别？</summary>
+            <p>「再办一场」从自己最近发起的活动中选一场，可以分别勾选要沿用的地点、公告和报名设置。「套用活动」可以按名称或地址搜索已有活动，确认后会替换当前活动信息和报名设置。两种方式都要核对本次时间。</p>
+          </details>
+          <details>
+            <summary>活动满员了，还能报名吗？</summary>
+            <p>报名开放时，满员后可以加入候补。有正式队员退出时，系统会按候补顺序递补。请在活动详情里确认自己的报名状态。</p>
+          </details>
+          <details>
+            <summary>谁可以发布车位或搭车？</summary>
+            <p>发起人开启搭车后，正式队员可以在活动详情的「搭车同行」发布车位，或选择「搭这辆车」。每人占一座，提供的空座数不含司机。行程有变时，请及时退座并联系车主。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="join">
+      <div class="wrap join">
+        <div><h2>下一次，一起出发</h2><p>打开微信扫一扫，或搜索小程序「趣伴云起」。</p></div>
+        <a class="code" href="./web_home/assets/miniprogram-code.jpg" aria-label="查看完整小程序码"><img src="./web_home/assets/miniprogram-code.jpg" alt="趣伴云起微信小程序码" width="155" height="155" loading="lazy"></a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 趣伴云起</span><a href="#top">回到顶部 ↑</a></div></footer>
+  <dialog id="qr" aria-labelledby="qr-title">
+    <form method="dialog"><button aria-label="关闭小程序码"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <h2 id="qr-title">微信扫码体验</h2>
+    <img class="qr-image" src="./web_home/assets/miniprogram-code.jpg" width="208" height="208" alt="趣伴云起小程序码">
+    <p>用微信扫一扫，或在微信搜索「趣伴云起」。手机上可保存原图，再从扫一扫的相册中识别。</p>
+    <a class="btn dark" href="./web_home/assets/miniprogram-code.jpg" download="趣伴云起-微信小程序码.jpg"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>保存小程序码</a>
+  </dialog>
+</body>
+</html>
